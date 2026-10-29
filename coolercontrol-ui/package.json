@@ -46,6 +46,7 @@
     },
     "devDependencies": {
         "@tsconfig/node22": "^22.0.6",
+        "@rolldown/binding-linux-loong64-gnu": "npm:@rolldown-loong64/binding-linux-loong64-gnu@^1.2.8",
         "@types/d3": "^7.4.3",
         "@types/jsdom": "^30.0.0",
         "@types/lodash": "^4.17.27",
@@ -58,6 +59,7 @@
         "autoprefixer": "^10.6.2",
         "baseline-browser-mapping": "^2.11.35",
         "jsdom": "^31.0.0",
+        "lightningcss-linux-loong64-gnu": "npm:@loong64/lightningcss-linux-loong64-gnu@^1.33.0",
         "npm-run-all2": "^9.0.4",
         "postcss": "^8.5.32",
         "sass": "^1.108.1",
@@ -81,7 +83,9 @@
         "js-beautify": {
             "glob": "^14.0.4"
         },
-        "postcss-selector-parser": "^7.1.6"
+        "postcss-selector-parser": "^7.1.6",
+        "rolldown": "npm:@loong64/rolldown",
+        "lightningcss": "npm:@loong64/lightningcss"
     },
     "allowScripts": {
         "core-js": false,
